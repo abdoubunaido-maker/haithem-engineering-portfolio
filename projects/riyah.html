@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Riyah — Wind-Turbine Design &amp; Performance Prediction | Haithem Benaida</title>
-<meta name="description" content="Riyah: a web application for horizontal-axis wind-turbine aerodynamic design and performance prediction, built on blade-element momentum theory with four polar routes including parametric SU2 RANS, Viterna-Corrigan extrapolation and differential-evolution optimisation. Validated against MEXICO and NREL UAE Phase VI experimental data.">
+<title>Riyah — Computational Engineering Laboratory | Haithem Benaida</title>
+<meta name="description" content="Riyah is a computational engineering laboratory for rotor and wing aerodynamics, nozzle flow and numerical methods, with interactive models, rotor benchmarks and exportable study records.">
 <meta name="author" content="Haithem Abd Allah Benaida">
-<meta property="og:title" content="Riyah — HAWT design and performance prediction">
-<meta property="og:description" content="Blade-element momentum theory wrapped in a usable design tool: four polar routes including automated SU2 RANS, loss corrections, blade geometry and optimisation. C_P RMSE 0.028 against MEXICO and 0.038 against NREL UAE Phase VI.">
+<meta property="og:title" content="Riyah — Computational engineering laboratory">
+<meta property="og:description" content="Explore airfoil polars, blade design, BEM rotor analysis, wing loading, nozzle flow, benchmarks and study exports in one workspace.">
 <link rel="stylesheet" href="../assets/css/site.css">
 <link rel="stylesheet" href="../assets/css/atmosphere.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232459c4'/><text x='16' y='22' font-family='monospace' font-size='16' font-weight='bold' text-anchor='middle' fill='%23ffffff'>HB</text></svg>">
@@ -39,30 +39,27 @@
       <div class="eyebrow">Case study · Wind energy · Engineering software</div>
       <h1 style="max-width:16ch">Riyah<span class="grad">.</span></h1>
       <p class="lede">
-        A wind-turbine design and performance-prediction application. Riyah takes
-        blade-element momentum theory — fast enough to sit inside an optimisation loop — and wraps
-        it in the parts that usually stop people using it: airfoil-polar acquisition, post-stall
-        extrapolation, loss corrections, blade geometry generation and result visualisation —
-        including a <strong>parametric SU2 RANS pipeline with automated meshing</strong> for polars
-        beyond the reach of the cheap models. Validated against <strong>MEXICO</strong> and
-        <strong>NREL UAE Phase VI</strong> experimental data, and delivered through a
-        <strong>bespoke HTML/CSS front end</strong>.
+        A <strong>computational engineering laboratory</strong> connecting physical models,
+        calculations and their assumptions. Riyah brings airfoil analysis, blade design, BEM
+        rotor performance, wing loading and nozzle flow into one workspace, alongside benchmarks,
+        numerical-methods learning and exportable study records. The wind-turbine workflow below
+        remains the focus of this case study.
       </p>
       <div class="chips">
         <span class="chip chip-accent">Web application</span>
         <span class="chip">HTML / CSS front end</span>
         <span class="chip">BEM</span>
         <span class="chip">Panel / XFOIL / NeuralFoil</span>
-        <span class="chip chip-accent">SU2 RANS polars</span>
+        <span class="chip chip-accent">Wing &amp; nozzle flow</span>
         <span class="chip">Viterna–Corrigan</span>
         <span class="chip">Schmitz design</span>
         <span class="chip">Differential evolution</span>
       </div>
       <div class="btn-row">
-        <a class="btn btn-primary" href="#method">The method
+        <a class="btn btn-primary" href="https://riyah-1079760154242.europe-west1.run.app/">Visit Riyah
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a class="btn" href="#cfd-polars">SU2 CFD polars</a>
+        <a class="btn" href="#cfd-polars">Explore the laboratory</a>
         <a class="btn" href="#validation">Experimental validation</a>
         <a class="btn" href="formula-student.html">Other case study</a>
       </div>
@@ -109,9 +106,9 @@
             <span class="metric-note">Viterna–Corrigan extrapolation</span>
           </div>
           <div class="metric">
-            <span class="metric-val">0.028</span>
-            <span class="metric-label">C<sub>P</sub> RMSE vs experiment</span>
-            <span class="metric-note">MEXICO rotor · 0.038 on NREL UAE Phase VI</span>
+            <span class="metric-val">2</span>
+            <span class="metric-label">Rotor benchmark datasets</span>
+            <span class="metric-note">MEXICO · NREL UAE Phase VI</span>
           </div>
           <div class="metric">
             <span class="metric-val">DE</span>
@@ -128,7 +125,7 @@
             <ul class="muted mb-0" style="font-size:.92rem">
               <li>Interactive definition of rotor and operating parameters</li>
               <li>Airfoil data from a local database, fetched sources, or user upload</li>
-              <li>Four polar routes: panel method, XFOIL, NeuralFoil, or SU2 RANS CFD</li>
+              <li>Section polars from XFOIL, NeuralFoil, thin-airfoil theory or measured tables</li>
               <li>Extrapolation beyond the supplied angle-of-attack range</li>
             </ul>
           </div>
@@ -157,7 +154,7 @@
         </p>
         <figure class="figure">
           <div class="figure-media" style="background:var(--panel-2);padding:18px 10px">
-            <svg viewBox="0 0 880 400" role="img" aria-label="Architecture diagram: rotor inputs and four airfoil data sources including an automated SU2 RANS pipeline feed polar preparation, which feeds the BEM solver with loss corrections, producing performance outputs; the optimiser wraps the solver in a search loop and the blade view renders the geometry.">
+            <svg viewBox="0 0 880 400" role="img" aria-label="Architecture diagram: rotor inputs and airfoil data sources feed polar preparation, which feeds the BEM solver with loss corrections, producing performance outputs; the optimiser wraps the solver in a search loop and the blade view renders the geometry.">
               <defs>
                 <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
                   <path d="M0 0 L10 5 L0 10 z" fill="#5278bd"/>
@@ -177,8 +174,8 @@
                 <text x="32" y="164" fill="#5278bd" font-size="11">AIRFOIL DATA</text>
                 <text x="32" y="186" fill="#9db0cb" font-size="11">local database</text>
                 <text x="32" y="204" fill="#9db0cb" font-size="11">fetch / upload</text>
-                <text x="32" y="222" fill="#9db0cb" font-size="11">panel · XFOIL · NeuralFoil</text>
-                <text x="32" y="240" fill="#8298b5" font-size="11">SU2 RANS + auto-mesh</text>
+                <text x="32" y="222" fill="#9db0cb" font-size="11">XFOIL · NeuralFoil</text>
+                <text x="32" y="240" fill="#8298b5" font-size="11">thin-airfoil theory</text>
 
                 <!-- polar prep -->
                 <rect x="248" y="140" width="180" height="104" rx="10" fill="#16223c" stroke="#5278bd" stroke-opacity=".5"/>
@@ -367,7 +364,7 @@
         <h2 style="margin-top:.55rem">The part that decides whether the answer means anything</h2>
         <p>
           A BEM code is only as good as its C<sub>l</sub>(α, Re) and C<sub>d</sub>(α, Re) tables. Riyah
-          supports four routes to them, because no single source is always available:
+          supports several sources, because no single source is always available:
         </p>
         <ol class="steps">
           <li>
@@ -380,7 +377,7 @@
           </li>
           <li>
             <h3>Generate or predict</h3>
-            <p>Four interchangeable routes, spanning three fidelity levels: a built-in <strong>panel method</strong>, <strong>XFOIL</strong> at the required Reynolds number, <strong>NeuralFoil</strong> for a fast learned estimate, or <strong>parametric RANS CFD in SU2</strong> with automated meshing. This is the same batch-XFOIL instinct used in the Formula Student airfoil campaign, applied to rotor sections — and extended one fidelity level higher.</p>
+            <p>The Airfoil Lab compares <strong>XFOIL</strong>, <strong>NeuralFoil</strong> and <strong>thin-airfoil theory</strong> at the selected conditions. Measured tables provide another source for comparison. Each model has its own assumptions and limits.</p>
           </li>
           <li>
             <h3>Extrapolate to ±180°</h3>
@@ -399,129 +396,24 @@
         </div>
       </section>
 
-      <!-- ---------- SU2 CFD polar generation ---------- -->
+      <!-- ---------- Current laboratory ---------- -->
       <section id="cfd-polars">
-        <div class="eyebrow">05 · CFD polar generation</div>
-        <h2 style="margin-top:.55rem">Automating SU2 into a polar generator</h2>
-        <p>
-          XFOIL and NeuralFoil are fast because they are cheap models: a viscous–inviscid panel
-          formulation and a learned surrogate of it. Both are excellent in attached flow and both
-          degrade where rotor sections actually spend their off-design life — near and beyond stall,
-          where the boundary layer separates and the integral formulation stops being a good
-          description of the flow.
-        </p>
-        <p>
-          The fourth route replaces the model with a field solution. A <strong>parametric SU2
-          pipeline</strong> sweeps the section through incidence, solving RANS at each point and
-          assembling the resulting forces into the same C<sub>l</sub>(α), C<sub>d</sub>(α) table format
-          the BEM solver already consumes. The important part is not that SU2 can do this — it is that
-          the <strong>meshing is automated</strong>, so a polar is produced by one command rather than
-          by hand-building a case per angle of attack.
-        </p>
-
-        <div class="callout result">
-          <span class="callout-title">Why the automation is the contribution</span>
-          <p class="mb-0">
-            Running one CFD case is a solved problem. Running a <em>sweep</em> of them unattended is
-            an engineering problem: geometry has to be regenerated per incidence, the mesh has to
-            come out valid every time without manual repair, cases have to be written, solved,
-            checked for convergence and parsed, and a single diverged point must not silently poison
-            the polar. That plumbing is what turns a solver into a design tool — the same instinct as
-            the batch-XFOIL campaign in the Formula Student work, one fidelity level up.
-          </p>
-        </div>
-
-        <h3>The pipeline</h3>
-        <ol class="steps">
-          <li>
-            <h3>Parametrise the section and the sweep</h3>
-            <p>Take the airfoil coordinates and the target Reynolds number, and define the incidence list to be solved. Each incidence becomes an independent case, so the sweep is restartable and individual points can be re-run without redoing the polar.</p>
-          </li>
-          <li>
-            <h3>Generate the mesh automatically</h3>
-            <p>Build the domain and discretisation around the section programmatically for every case, with boundary-layer refinement at the wall. Automating this is what removes the manual step that normally makes CFD polars impractical — and it keeps the discretisation consistent across the sweep, so differences between points are physics rather than meshing luck.</p>
-          </li>
-          <li>
-            <h3>Write the case and solve</h3>
-            <p>Emit the SU2 configuration for each incidence — freestream conditions, angle of attack, solver and convergence settings — and run the solve. Cases are driven from Python rather than the GUI, which is what makes an unattended sweep possible.</p>
-          </li>
-          <li>
-            <h3>Check convergence, then extract forces</h3>
-            <p>Read the residual history and the force breakdown, and treat a case that did not converge as a failed point rather than a number. Separated cases near stall are exactly where a solver can stall out or oscillate, so this check is what keeps a bad point from being interpolated straight into the rotor model.</p>
-          </li>
-          <li>
-            <h3>Assemble the polar and hand it to the solver</h3>
-            <p>Collect the converged points into the same table format as every other route, then pass it through the identical Viterna–Corrigan ±180° extrapolation and into BEM. Because the interface is shared, a CFD polar and an XFOIL polar are drop-in replacements — which is what makes a like-for-like fidelity comparison possible at all.</p>
-          </li>
-        </ol>
-
-        <div class="table-wrap">
-          <table>
-            <caption><span class="fig-num">Table 2</span>The four polar routes, and what each is actually for. Cost and fidelity trade against each other; the point of supporting all four is being able to choose per case.</caption>
-            <thead><tr><th>Route</th><th>Model</th><th>Cost per polar</th><th>Where it earns its place</th></tr></thead>
-            <tbody>
-              <tr>
-                <td><strong>Panel method</strong></td>
-                <td>Inviscid, built in</td>
-                <td class="num">~instant</td>
-                <td>Sanity checks and first geometry passes, with no external dependency.</td>
-              </tr>
-              <tr>
-                <td><strong>NeuralFoil</strong></td>
-                <td>Learned surrogate</td>
-                <td class="num">~instant</td>
-                <td>Large sweeps inside an optimisation loop, where thousands of evaluations are needed.</td>
-              </tr>
-              <tr>
-                <td><strong>XFOIL</strong></td>
-                <td>Viscous–inviscid integral</td>
-                <td class="num">seconds</td>
-                <td>The workhorse in attached flow at the correct Reynolds number.</td>
-              </tr>
-              <tr>
-                <td><strong>SU2 RANS</strong></td>
-                <td>Field solution, automated mesh</td>
-                <td class="num">orders of magnitude higher</td>
-                <td>Separated flow near stall, and as an independent check on what the cheap models claim.</td>
-              </tr>
-            </tbody>
-          </table>
-          <div class="table-note">Costs are relative orders of magnitude, not measured timings. RANS is not "more correct" by default — it trades an integral boundary-layer model for a turbulence model, and inherits that model's weaknesses in strong separation.</div>
-        </div>
-
-        <h3>What this buys, and what it does not</h3>
+        <div class="eyebrow">05 · Beyond the rotor</div>
+        <h2 style="margin-top:.55rem">A broader engineering laboratory</h2>
+        <p>Riyah now extends beyond the original wind-turbine workflow. Its live module directory
+          connects aerodynamics, turbomachinery, compressible flow and numerical methods.</p>
         <div class="grid-2">
-          <div class="card">
-            <h3 class="mt-0">What it buys</h3>
-            <ul class="muted mb-0" style="font-size:.93rem">
-              <li><strong>A cross-fidelity check inside one tool.</strong> The same section can be run through XFOIL and through RANS and the polars overlaid, so the disagreement is visible instead of assumed away.</li>
-              <li><strong>Sections outside the cheap models' comfort zone</strong> — thick rotor root sections and near-stall incidence.</li>
-              <li><strong>Repeatability.</strong> One command reproduces a whole polar with consistent discretisation, rather than a folder of hand-built cases.</li>
-              <li><strong>A drop-in interface.</strong> CFD polars enter BEM through exactly the same path as every other source.</li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3 class="mt-0">What it does not establish</h3>
-            <ul class="muted mb-0" style="font-size:.93rem">
-              <li>RANS answers depend on the <strong>turbulence model</strong>; two-equation models are known to be weakest in exactly the separated regime this route targets.</li>
-              <li>An automated mesh is not automatically a <strong>good</strong> mesh — near-wall resolution and grid sensitivity still have to be demonstrated per section, not assumed because the script ran.</li>
-              <li>Steady RANS does not capture <strong>unsteady separation</strong> or vortex shedding past stall.</li>
-              <li>None of this is experimental validation. The experimental anchor for Riyah remains <a href="#validation">MEXICO and NREL UAE Phase VI</a>.</li>
-            </ul>
-          </div>
+          <div class="card"><h3 class="mt-0">Wing &amp; nozzle</h3>
+            <p>Explore wing spanwise loading with Schrenk and lifting-line comparisons, or study
+              nozzle flow with quasi-one-dimensional theory and an axisymmetric solution.</p></div>
+          <div class="card"><h3 class="mt-0">Methods &amp; learning</h3>
+            <p>The Methods Laboratory covers discretisation, solver comparisons and mesh convergence.
+              The site also offers an engineering manual and lessons; some numerical-methods material
+              and planned capabilities remain works in progress.</p></div>
         </div>
-
-        <div class="callout warn">
-          <span class="callout-title">Verification status — stated plainly</span>
-          <p class="mb-0">
-            This section documents the <strong>capability and the pipeline architecture</strong>. The
-            per-section solver settings, turbulence model, near-wall resolution, grid-convergence
-            study and the XFOIL-versus-RANS polar comparisons belong with the project report and are
-            not published here yet. No accuracy claim is made for this route until those exist — a
-            CFD pipeline that has not had its grid sensitivity checked is a way of producing numbers,
-            not yet a way of producing evidence.
-          </p>
-        </div>
+        <p>The workspace supports English and Arabic, including right-to-left layout, and includes
+          a technical glossary in Arabic, English and French.</p>
+        <a class="btn" href="https://riyah-1079760154242.europe-west1.run.app/#platform">Browse all modules</a>
       </section>
 
       <!-- ---------- Blade design ---------- -->
@@ -599,8 +491,7 @@
           A design tool that has never reproduced a measured answer is just a random-number generator
           with a nice interface. Riyah has <strong>built-in validation cases</strong> against two
           published experimental campaigns, chosen because they test different things — and the
-          comparison is scored as an <strong>RMSE across the C<sub>P</sub> curve</strong>, not a single
-          matched operating point.
+          comparison shows predictions alongside the published measurements.
         </p>
 
         <div class="grid-2">
@@ -612,9 +503,6 @@
               model rotor measured in a large wind tunnel, with pressure and load data across a range
               of operating conditions. A well-characterised, largely attached-flow case.
             </p>
-            <div class="stat-row">
-              <div><b>0.028</b>C<sub>P</sub> RMSE</div>
-            </div>
             <p class="mb-0" style="font-size:.9rem">
               Tests whether the solver, loss corrections and polar pipeline reproduce measured rotor
               performance in the regime where BEM is expected to work well.
@@ -629,9 +517,6 @@
               regime</strong>, where the answer depends on post-stall polar extrapolation and the
               high-induction correction rather than clean attached-flow physics.
             </p>
-            <div class="stat-row">
-              <div><b>0.038</b>C<sub>P</sub> RMSE</div>
-            </div>
             <p class="mb-0" style="font-size:.9rem">
               A BEM code can look excellent in attached flow and still be badly wrong here — which is
               exactly why this case is included.
@@ -640,13 +525,10 @@
         </div>
 
         <div class="callout result">
-          <span class="callout-title">Why RMSE rather than a matched peak</span>
-          <p class="mb-0">
-            Quoting a single reproduced optimum proves very little — a model can be tuned to hit one
-            point. An <strong>RMSE over the whole power-coefficient curve against measurement</strong>
-            tests the shape of the prediction, and the higher error on Phase VI (0.038 vs 0.028) is
-            the expected signature of stalled flow being harder to predict than attached flow.
-          </p>
+          <span class="callout-title">Look beyond a matched peak</span>
+          <p class="mb-0">Compare predictions and residuals across the measured operating points,
+            not just a single optimum. The live benchmark module shows the measurements alongside
+            the prediction; results depend on the chosen inputs and model assumptions.</p>
         </div>
 
         <div class="callout">
@@ -692,8 +574,8 @@
         <ul class="muted">
           <li><strong>Yawed and sheared inflow</strong> — skewed-wake correction and a proper inflow model.</li>
           <li><strong>AEP-driven optimisation</strong> with site wind distributions and a tip-speed/noise constraint, rather than single-point C<sub>P</sub>.</li>
-          <li><strong>Published benchmark plots</strong> — the MEXICO and Phase VI comparison curves with versioned inputs, alongside the RMSE figures.</li>
-          <li><strong>Published cross-fidelity comparisons</strong> — the SU2 route already generates RANS polars; what is still missing is the published XFOIL-versus-RANS overlay with a grid-convergence study, and a rotor-level CFD comparison at selected operating points.</li>
+          <li><strong>Benchmark reproducibility</strong> — retain comparison inputs, polar sources and model settings alongside the results.</li>
+          <li><strong>Cross-fidelity comparisons</strong> — document model differences and grid sensitivity when comparing against higher-fidelity solutions.</li>
           <li><strong>Documentation and tests</strong> — a documented module API and a regression suite around the built-in validation cases.</li>
         </ul>
       </section>
@@ -709,7 +591,7 @@
           </div>
           <div class="skill-card">
             <h3>Aerodynamics</h3>
-            <ul><li>Blade-element momentum solver</li><li>Panel / XFOIL / NeuralFoil polars</li><li>SU2 RANS polar generation</li><li>Viterna–Corrigan extrapolation</li><li>Prandtl / high-induction corrections</li></ul>
+            <ul><li>Blade-element momentum solver</li><li>XFOIL / NeuralFoil / thin-airfoil polars</li><li>Viterna–Corrigan extrapolation</li><li>Prandtl / high-induction corrections</li></ul>
           </div>
           <div class="skill-card">
             <h3>Numerics</h3>
@@ -717,19 +599,17 @@
           </div>
           <div class="skill-card">
             <h3>Output</h3>
-            <ul><li>C<sub>P</sub>–λ and C<sub>T</sub>–λ curves</li><li>Spanwise load distributions</li><li>3D blade geometry view</li></ul>
+            <ul><li>C<sub>P</sub>–λ and C<sub>T</sub>–λ curves</li><li>Spanwise load distributions</li><li>3D blade geometry view</li><li>CSV, Markdown, HTML &amp; JSON exports</li></ul>
           </div>
         </div>
 
         <div class="callout">
           <span class="callout-title">Access</span>
           <p class="mb-0">
-            Riyah runs as a <strong>web application with a bespoke HTML/CSS front end</strong>,
-            rebuilt from the original prototype so the layout and result visualisation are fully
-            controlled. The source repository is not public, so this page documents the method and
-            capabilities rather than the code. If you would like a
-            walkthrough of the running app or a discussion of the modelling, please
-            <a href="../index.html#contact">get in touch</a>.
+            <a href="https://riyah-1079760154242.europe-west1.run.app/">Visit the live Riyah website</a>
+            or <a href="https://riyah-1079760154242.europe-west1.run.app/app#/home">enter the workspace</a>.
+            The source repository is private; the live site runs on Google Cloud Run. For a
+            walkthrough or a discussion of the modelling, please <a href="../index.html#contact">get in touch</a>.
           </p>
         </div>
 
@@ -761,7 +641,7 @@
         <li><a href="#architecture">Architecture</a></li>
         <li><a href="#method">BEM method</a></li>
         <li><a href="#polars">Airfoil polars</a></li>
-        <li><a href="#cfd-polars">CFD polars (SU2)</a></li>
+        <li><a href="#cfd-polars">Beyond the rotor</a></li>
         <li><a href="#design">Blade design</a></li>
         <li><a href="#optimisation">Optimisation</a></li>
         <li><a href="#validation">Validation</a></li>
